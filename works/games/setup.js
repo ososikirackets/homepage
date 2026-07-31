@@ -1,6 +1,6 @@
 const games = [
     {
-        image: "image/vec3.png",
+        image: "image/vec4.png",
         title: "V*ector Space",
         year: "2026",
         creator: "いぽた、梅雨酒",
