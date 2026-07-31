@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>お躁式ラケッツ!</title>
+        <link rel="stylesheet" href="../style.css" />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body data-page="home" data-root="../">
+        <div data-include="../partials/header.html"></div>
+
+        <main>
+            <div class="container" id="members"></div>
+        </main>
+
+        <div data-include="../partials/footer.html"></div>
+
+        <script>
+            const container = document.getElementById("members")
+
+            const data = [
+                {
+                    name: "いぽた",
+                    image: "images/いぽた.png",
+                    html: `
+                        弾幕とメトロイドヴァニアが好きなオタク。
+                        <a href="https://x.com/ipota_zero" target="_blank">X</a>
+                        <a href="https://www.npmjs.com/~ipota" target="_blank">npm</a>
+                    `,
+                },
+                {
+                    name: "梅雨酒",
+                    image: "images/梅雨酒.png",
+                    html: `
+                        カービィやパズルゲームが好き。アクションゲームは苦手。
+                        <a href="https://x.com/tsuyuzake" target="_blank">X</a>
+                    `,
+                },
+                {
+                    name: "Well_Defined",
+                    image: "",
+                    html: ``,
+                },
+            ]
+
+            data.forEach((m) => {
+                container.insertAdjacentHTML(
+                    "beforeend",
+                    `
+                        <div class="member">
+                            <img src="${m.image}" />
+                            <div class="name">${m.name}</div>
+                            <div class="description">${m.html}</div>
+                        </div>
+                    `,
+                )
+            })
+        </script>
+
+        <script src="../include.js"></script>
+    </body>
+</html>

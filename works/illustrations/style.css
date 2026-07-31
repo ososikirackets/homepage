@@ -1,0 +1,22 @@
+.group {
+    .title {
+        width: 100%;
+
+        font-size: 1.2em;
+
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 4px;
+    }
+
+    .images {
+        padding: 1em 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1em;
+        justify-content: space-between;
+    }
+
+    canvas {
+        height: 100px;
+    }
+}

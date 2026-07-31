@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Illustrations | Works | お躁式ラケッツ!</title>
+        <link rel="stylesheet" href="../../style.css" />
+        <link rel="stylesheet" href="style.css" />
+
+        <script src="https://unpkg.com/ag-psd/dist/bundle.js"></script>
+
+        <script
+            type="module"
+            src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+    </head>
+    <body data-page="works" data-root="../../">
+        <div data-include="../../partials/header.html"></div>
+
+        <main>
+            <div class="container">
+                <h1>Illustrations</h1>
+
+                <section>
+                    <h2>絵</h2>
+                    <div id="psd-output"></div>
+                </section>
+
+                <section>
+                    <h2>一枚絵</h2>
+                    <div>
+                        <div>梅雨酒</div>
+                        <img src="./illustrations/背景1.png" alt="" />
+                    </div>
+                    <div>
+                        <div>いぽた</div>
+                        <img src="./illustrations/星空(いぽた).png" alt="" />
+                    </div>
+                </section>
+
+                <section>
+                    <h2>3D</h2>
+                    <div>The Vectorized Days!(いぽた)</div>
+                    <model-viewer src="./hare.glb" alt="3Dモデル" auto-rotate camera-controls> </model-viewer>
+                </section>
+            </div>
+        </main>
+
+        <div data-include="../../partials/footer.html"></div>
+
+        <script src="./setup.js"></script>
+        <script src="../../include.js"></script>
+    </body>
+</html>

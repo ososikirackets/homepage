@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Musics | Works | お躁式ラケッツ!</title>
+        <link rel="stylesheet" href="../../style.css" />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body data-page="works" data-root="../../">
+        <div data-include="../../partials/header.html"></div>
+
+        <main>
+            <div class="container">
+                <h1>Musics</h1>
+
+                <section id="musics"></section>
+            </div>
+        </main>
+
+        <div data-include="../../partials/footer.html"></div>
+
+        <script>
+            const data = [
+                {
+                    "title": "ムスビガミ.last-battle",
+                    "year": "2026/4",
+                    "author": "Well_Defined",
+                    "description":
+                        '<a href="https://ipotazero.github.io/musubigami/" target="_blank">ムスビガミ</a>のラストバトル',
+                    "path": "musics/musubigami/block.mp3",
+                    "thumbnail": "thumbnails/musubigami.png",
+                    "tags": ["ムスビガミ", "MINOR", "三拍子", "Waltz"],
+                },
+                {
+                    "title": "まるでパズル感覚で",
+                    "year": "2026/1",
+                    "author": "梅雨酒",
+                    "description":
+                        '<a href="https://ipotazero.github.io/musubigami/" target="_blank">ムスビガミ</a>のボス画面',
+                    "path": "musics/musubigami/まるでパズル感覚で.mp3",
+                    "thumbnail": "thumbnails/musubigami.png",
+                    "tags": ["ムスビガミ", "MINOR"],
+                },
+                {
+                    "title": "ムスビガミ.botu",
+                    "year": "2026/4",
+                    "author": "Well_Defined",
+                    "description":
+                        '<a href="https://ipotazero.github.io/musubigami/" target="_blank">ムスビガミ</a>のボツ',
+                    "path": "musics/musubigami/puzzle.mp3",
+                    "thumbnail": "thumbnails/musubigami.png",
+                    "tags": ["ムスビガミ", "MAJOR", "pop"],
+                },
+                {
+                    "title": "ムスビガミ.battle",
+                    "year": "2026/4",
+                    "author": "Well_Defined",
+                    "description":
+                        '<a href="https://ipotazero.github.io/musubigami/" target="_blank">ムスビガミ</a>のパズル画面',
+                    "path": "musics/musubigami/why_was_faith_lost.mp3",
+                    "thumbnail": "thumbnails/musubigami.png",
+                    "tags": ["ムスビガミ", "MINOR"],
+                },
+                {
+                    "title": "仲介行脚",
+                    "year": "2026/1",
+                    "author": "梅雨酒",
+                    "description":
+                        '<a href="https://ipotazero.github.io/musubigami/" target="_blank">ムスビガミ</a>のマップ画面',
+                    "path": "musics/musubigami/仲介行脚.mp3",
+                    "thumbnail": "thumbnails/musubigami.png",
+                    "tags": ["ムスビガミ", "MINOR", "三拍子"],
+                },
+                {
+                    "title": "信仰の残り香",
+                    "year": "2026/1",
+                    "author": "梅雨酒",
+                    "description":
+                        '<a href="https://ipotazero.github.io/musubigami/" target="_blank">ムスビガミ</a>のタイトル画面',
+                    "path": "musics/musubigami/信仰の残り香.mp3",
+                    "thumbnail": "thumbnails/musubigami.png",
+                    "tags": ["ムスビガミ", "MINOR"],
+                },
+
+                {
+                    "title": "ただの誤謬",
+                    "year": "2026/1",
+                    "author": "梅雨酒",
+                    "description":
+                        '<a href="https://kishunankoubai.github.io/WhyTheWorldWillNotEnd/" target="_blank">世界が終わらない理由。</a>のゲーム画面',
+                    "path": "musics/world/ただの誤謬.mp3",
+                    "thumbnail": "thumbnails/WhyTheWorldWillNotEndIcon.png",
+                    "tags": ["世界が終わらない理由。", "MINOR", "三拍子"],
+                },
+                {
+                    "title": "今日未明、隣町にて",
+                    "year": "2026/3",
+                    "author": "梅雨酒",
+                    "description":
+                        '<a href="https://kishunankoubai.github.io/WhyTheWorldWillNotEnd/" target="_blank">世界が終わらない理由。</a>のタイトル画面',
+                    "path": "musics/world/今日未明、隣町にて.mp3",
+                    "thumbnail": "thumbnails/WhyTheWorldWillNotEndIcon.png",
+                    "tags": ["世界が終わらない理由。", "MINOR"],
+                },
+
+                {
+                    "title": "彷徨う回顧録",
+                    "year": "2025/10",
+                    "author": "梅雨酒",
+                    "description":
+                        '<a href="https://kishunankoubai.github.io/MazeMemoirs/" target="_blank"> MazeMemoirs </a>のタイトル画面',
+                    "path": "musics/maze/彷徨う回顧録.mp3",
+                    "thumbnail": "thumbnails/maze.PNG",
+                    "tags": ["MazeMemoirs", "MINOR"],
+                },
+                {
+                    "title": "迷子はどこへ",
+                    "year": "2025/10",
+                    "author": "梅雨酒",
+                    "description":
+                        '<a href="https://kishunankoubai.github.io/MazeMemoirs/" target="_blank"> MazeMemoirs </a>のステージ内',
+                    "path": "musics/maze/迷子はどこへ.mp3",
+                    "thumbnail": "thumbnails/maze.PNG",
+                    "tags": ["MazeMemoirs", "MINOR"],
+                },
+                {
+                    "title": "日常への出口",
+                    "year": "2025/10",
+                    "author": "梅雨酒",
+                    "description":
+                        '<a href="https://kishunankoubai.github.io/MazeMemoirs/" target="_blank"> MazeMemoirs </a>のエンディング',
+                    "path": "musics/maze/日常への出口.mp3",
+                    "thumbnail": "thumbnails/maze.PNG",
+                    "tags": ["MazeMemoirs", "MAJOR"],
+                },
+                {
+                    "title": "ひとやしきの魔女-title",
+                    "year": "2025/10",
+                    "author": "Well_Defined",
+                    "description":
+                        '<a href="https://ipotazero.github.io/witch-of-the-monocular/" target="_blank"> ひとやしきの魔女 </a>のタイトル画面',
+                    "path": "musics/wotm/title.mp3",
+                    "thumbnail": "thumbnails/wotm.png",
+                    "tags": ["wotm", "MINOR", "五拍子"],
+                },
+                {
+                    "title": "魔力の止水域",
+                    "year": "2025/10",
+                    "author": "梅雨酒",
+                    "description":
+                        '<a href="https://ipotazero.github.io/witch-of-the-monocular/" target="_blank"> ひとやしきの魔女 </a>の探索画面',
+                    "path": "musics/wotm/魔力の止水域.m4a",
+                    "thumbnail": "thumbnails/wotm.png",
+                    "tags": ["wotm", "MINOR", "MAJOR"],
+                },
+                {
+                    "title": "ひとやしきの魔女-puzzle",
+                    "year": "2025/10",
+                    "author": "Well_Defined",
+                    "description":
+                        '<a href="https://ipotazero.github.io/witch-of-the-monocular/" target="_blank"> ひとやしきの魔女 </a>のパズル画面',
+                    "path": "musics/wotm/puzzle.mp3",
+                    "thumbnail": "thumbnails/wotm.png",
+                    "tags": ["wotm", "MINOR"],
+                },
+                {
+                    "title": "ひとやしきの魔女-gishiki",
+                    "year": "2025/10",
+                    "author": "Well_Defined",
+                    "description":
+                        '<a href="https://ipotazero.github.io/witch-of-the-monocular/" target="_blank"> ひとやしきの魔女 </a>の儀式時。',
+                    "path": "musics/wotm/gishiki.mp3",
+                    "thumbnail": "thumbnails/wotm.png",
+                    "tags": ["wotm", "MINOR", "五拍子"],
+                },
+                {
+                    "title": "nontrapezodihedron",
+                    "year": "2025/7",
+                    "author": "梅雨酒",
+                    "description":
+                        '<a href="https://ipotazero.github.io/With-Yignwi/" target="_blank"> With-Yignwi </a>のタイトル画面',
+                    "path": "musics/With-Yignwi/nontrapezodihedron.mp3",
+                    "thumbnail": "thumbnails/maple.png",
+                    "tags": ["With-Yignwi", "MINOR"],
+                },
+                {
+                    "title": "一切れの諧謔",
+                    "year": "2025/7",
+                    "author": "梅雨酒",
+                    "description":
+                        '<a href="https://ipotazero.github.io/With-Yignwi/" target="_blank"> With-Yignwi </a>の物語パート',
+                    "path": "musics/With-Yignwi/一切れの諧謔.mp3",
+                    "thumbnail": "thumbnails/maple.png",
+                    "tags": ["With-Yignwi", "MINOR", "三拍子"],
+                },
+                {
+                    "title": "野晒しの地獄",
+                    "year": "2025/7",
+                    "author": "梅雨酒",
+                    "description":
+                        '<a href="https://ipotazero.github.io/With-Yignwi/" target="_blank"> With-Yignwi </a>のパズルパート',
+                    "path": "musics/With-Yignwi/野晒しの地獄.mp3",
+                    "thumbnail": "thumbnails/maple.png",
+                    "tags": ["With-Yignwi", "MINOR", "三拍子"],
+                },
+                {
+                    "title": "ちっぽけな煌めき",
+                    "year": "2025/8",
+                    "author": "梅雨酒",
+                    "description":
+                        '<a href="https://ipotazero.github.io/With-Yignwi/" target="_blank"> With-Yignwi </a>のクリア画面',
+                    "path": "musics/With-Yignwi/ちっぽけな煌めき.mp3",
+                    "thumbnail": "thumbnails/maple.png",
+                    "tags": ["With-Yignwi", "MINOR"],
+                },
+                {
+                    "title": "頽れた星",
+                    "year": "2025/8",
+                    "author": "梅雨酒",
+                    "description":
+                        '<a href="https://ipotazero.github.io/With-Yignwi/" target="_blank"> With-Yignwi </a>のオマケ画面',
+                    "path": "musics/With-Yignwi/頽れた星.mp3",
+                    "thumbnail": "thumbnails/maple.png",
+                    "tags": ["With-Yignwi", "MINOR"],
+                },
+
+                {
+                    "title": "おかたづけ",
+                    "year": "2025/4",
+                    "author": "梅雨酒",
+                    "description":
+                        '<a href="https://kishunankoubai.github.io/Pentamond2/" target="_blank"> Pentamond2 </a>のリザルト画面',
+                    "path": "musics/pentamond2/おかたづけ.m4a",
+                    "thumbnail": "thumbnails/pentamond.png",
+                    "tags": ["Pentamond2", "Pentamond", "MAJOR"],
+                },
+                {
+                    "title": "Top of the Pyramid",
+                    "year": "2025/2",
+                    "author": "梅雨酒",
+                    "description":
+                        '<a href="https://kishunankoubai.github.io/Pentamond2/" target="_blank"> Pentamond2 </a>のマルチプレイ',
+                    "path": "musics/pentamond2/Top of the Pyramid.m4a",
+                    "thumbnail": "thumbnails/pentamond.png",
+                    "tags": ["Pentamond2", "Pentamond", "MAJOR"],
+                },
+                {
+                    "title": "つみきのおしろ",
+                    "year": "2025/2",
+                    "author": "梅雨酒",
+                    "description":
+                        '<a href="https://kishunankoubai.github.io/Pentamond2/" target="_blank"> Pentamond2 </a>のモード選択',
+                    "path": "musics/pentamond2/つみきのおしろ.m4a",
+                    "thumbnail": "thumbnails/pentamond.png",
+                    "tags": ["Pentamond2", "Pentamond", "MAJOR"],
+                },
+                {
+                    "title": "さよならさんかく",
+                    "year": "2025/1",
+                    "author": "梅雨酒",
+                    "description":
+                        '<a href="https://kishunankoubai.github.io/Pentamond2/" target="_blank"> Pentamond2 </a>のヘルプ画面',
+                    "path": "musics/pentamond2/さよならさんかく.m4a",
+                    "thumbnail": "thumbnails/pentamond.png",
+                    "tags": ["Pentamond2", "Pentamond", "MAJOR"],
+                },
+                {
+                    "title": "まいんどすいーぱー-novel",
+                    "year": "2024/12",
+                    "author": "梅雨酒",
+                    "description": "問答シーンのBGM",
+                    "path": "musics/mind-sweeper/novel.m4a",
+                    "thumbnail": "thumbnails/heart.png",
+                    "tags": ["まいんどすいーぱー", "MAJOR"],
+                },
+                {
+                    "title": "まいんどすいーぱー-title",
+                    "year": "2024/12",
+                    "author": "Well_Defined",
+                    "description": "タイトルのBGM",
+                    "path": "musics/mind-sweeper/title.mp3",
+                    "thumbnail": "thumbnails/heart.png",
+                    "tags": ["まいんどすいーぱー", "MAJOR", "三拍子"],
+                },
+                {
+                    "title": "まいんどすいーぱー-mine",
+                    "year": "2024/12",
+                    "author": "Well_Defined",
+                    "description": "ゲームのBGM",
+                    "path": "musics/mind-sweeper/mine.mp3",
+                    "thumbnail": "thumbnails/heart.png",
+                    "tags": ["まいんどすいーぱー", "MINOR"],
+                },
+                {
+                    "title": "Intellectualization.wav",
+                    "year": "2024/12",
+                    "author": "Well_Defined",
+                    "description": "",
+                    "path": "musics/The Twilight Days!/Intellectualization.wav",
+                    "thumbnail": "thumbnails/bandage.png",
+                    "tags": ["MINOR"],
+                },
+                {
+                    "title": "Unreachability",
+                    "year": "2024/12",
+                    "author": "梅雨酒",
+                    "description":
+                        "<a href='https://ipotazero.github.io/vector-space/' target='_blank'>Vector Space</a>の後半BGM",
+                    "path": "musics/Unreachability.wav",
+                    "thumbnail": "thumbnails/82.png",
+                    "tags": ["Vector Space", "jazz", "MINOR"],
+                },
+                {
+                    "title": "Vector Space",
+                    "year": "2024/11",
+                    "author": "梅雨酒",
+                    "description":
+                        "<a href='https://ipotazero.github.io/vector-space/' target='_blank'>Vector Space</a>の前半BGM",
+                    "path": "musics/Vector Space.wav",
+                    "thumbnail": "thumbnails/82.png",
+                    "tags": ["Vector Space", "MINOR"],
+                },
+                {
+                    "title": "ならべてトライアングル",
+                    "year": "2024/11",
+                    "author": "梅雨酒",
+                    "description":
+                        "<a href='https://kishunankoubai.github.io/pentamond/' target='_blank'>Pentamond</a>のBGM",
+                    "path": "musics/ならべてトライアングル.m4a",
+                    "thumbnail": "thumbnails/pentamond.png",
+                    "tags": ["Pentamond", "MAJOR", "MINOR"],
+                },
+                {
+                    "title": "Projection.wav",
+                    "year": "2024/9",
+                    "author": "Well_Defined",
+                    "description": "",
+                    "path": "musics/The Twilight Days!/Projection.wav",
+                    "thumbnail": "thumbnails/bandage.png",
+                    "tags": ["MINOR"],
+                },
+                {
+                    "title": "Ascension!.wav",
+                    "year": "2024/8",
+                    "author": "Well_Defined",
+                    "description": "",
+                    "path": "musics/The Twilight Days!/Ascension!.wav",
+                    "thumbnail": "thumbnails/bandage.png",
+                    "tags": ["rock", "MINOR"],
+                },
+                {
+                    "title": "Amanojaku!.wav",
+                    "year": "2024/5",
+                    "author": "Well_Defined",
+                    "description": "",
+                    "path": "musics/The Twilight Days!/Amanojaku!.wav",
+                    "thumbnail": "thumbnails/bandage.png",
+                    "tags": ["rock", "MINOR"],
+                },
+                {
+                    "title": "ブンブンプーン",
+                    "year": "2024/5",
+                    "author": "梅雨酒",
+                    "description": "蚊の一生",
+                    "path": "musics/ブンブンプーン.m4a",
+                    "thumbnail": "thumbnails/mosquito.png",
+                    "tags": ["pop", "MAJOR"],
+                },
+                {
+                    "title": "マバラマダラ",
+                    "year": "2023/11",
+                    "author": "梅雨酒",
+                    "description": "Agravity Ballsのボス戦曲",
+                    "path": "musics/マバラマダラ.m4a",
+                    "thumbnail": "thumbnails/ag.png",
+                    "tags": ["Agravity Balls", "MINOR", "変拍子"],
+                },
+            ]
+
+            const musics = document.getElementById("musics")
+
+            data.forEach((m) => {
+                const tagsHtml = (m.tags || [])
+                    .filter(Boolean)
+                    .map((t) => `<span class="music-card__tag">${t}</span>`)
+                    .join("")
+
+                musics.insertAdjacentHTML(
+                    "beforeend",
+                    `
+                    <article class="music-card">
+                        ${m.thumbnail ? `<img class="music-card__thumb" src="${m.thumbnail}" alt="${m.title}">` : ""}
+                        <div class="music-card__body">
+                            <h2 class="music-card__title">${m.title}</h2>
+                            <p class="music-card__meta">${[m.author, m.year].filter(Boolean).join(" / ")}</p>
+                            ${m.description ? `<p class="music-card__desc">${m.description}</p>` : ""}
+                            ${tagsHtml ? `<div class="music-card__tags">${tagsHtml}</div>` : ""}
+                            <audio class="music-card__audio" controlslist="nodownload" src="${m.path}" controls></audio>
+                        </div>
+                    </article>
+                    `,
+                )
+            })
+
+            const audioList = Array.from(document.querySelectorAll("audio"))
+
+            audioList.forEach((audio) => {
+                audio.onplay = () => {
+                    audioList.filter((a) => a !== audio).forEach((a) => a.pause())
+                }
+            })
+        </script>
+
+        <script src="../../include.js"></script>
+    </body>
+</html>
