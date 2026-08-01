@@ -66,6 +66,20 @@ const works = [
     },
     {
         height: 100,
+        title: "doughnut(いぽた)",
+        url: "illustrations/doughnut.psd",
+        layers: [
+            ["レイヤー 1"],
+            ["レイヤー 2", "レイヤー 3"],
+            ["レイヤー 4"],
+            ["レイヤー 5"],
+            ["レイヤー 6"],
+            ["レイヤー 7"],
+            ["レイヤー 8"],
+        ],
+    },
+    {
+        height: 100,
         title: "ハチャモチャな冒険！(梅雨酒)",
         url: "illustrations/ハチャモチャな冒険！.psd",
         layers: Array.from({ length: 13 }, (_, i) => ["レイヤー " + (i + 1)]),

@@ -13,10 +13,16 @@
         display: flex;
         flex-wrap: wrap;
         gap: 1em;
-        justify-content: space-between;
+        justify-content: space-around;
     }
 
     canvas {
         height: 100px;
+    }
+}
+
+#一枚絵 {
+    img {
+        width: 100%;
     }
 }
