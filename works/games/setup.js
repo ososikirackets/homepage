@@ -137,8 +137,10 @@ const games = [
         year: "2026",
         creator: "いぽた",
         html: `
-            <p>弾幕3作目
-            <a href="https://ipotazero.github.io/The-Twilight-Days/" target="_blank">Play(PC向け)</a></p>
+            <p>
+                弾幕3作目、納得はいかなかった。
+                <a href="https://ipotazero.github.io/The-Twilight-Days/" target="_blank">Play(PC向け)</a>
+            </p>
         `,
     },
     {
