@@ -1,5 +1,15 @@
 const games = [
     {
+        image: "image/tsd.png",
+        title: "The Scattered Days!",
+        year: "2026",
+        creator: "いぽた",
+        html: `
+            <p>弾幕6作目</p>
+            <a href="https://ipotazero.github.io/The-Scattered-Days/" target="_blank">Play(スマホ/PC向け)</a>
+        `,
+    },
+    {
         image: "image/tvd.png",
         title: "The Vectorized Days! (Tentative)",
         year: "2026",
