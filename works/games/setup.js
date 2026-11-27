@@ -1,12 +1,53 @@
 const games = [
     {
+        image: "image/tsumiki.png",
+        title: "ツミキの倫理",
+        year: "2026",
+        creator: "いぽた、梅雨酒",
+        html: `
+            <p>部屋を片付けるパズルゲームです。</p>
+            <a href="https://ososikirackets.itch.io/tsumiki" target="_blank">Play(スマホ/PC向け)</a>
+        `,
+    },
+    {
+        image: "image/Pentamond3Thumbnail.png",
+        title: "Pentamond3",
+        year: "2026",
+        creator: "梅雨酒",
+        html: `
+            あのPentamondが遊びやすくなって帰ってきた！！
+            様々な便利機能やチュートリアルの追加！
+            ブロックを並べて様々な役を作り、最後まで生き残ろう！
+            <sapn style=\"color: red\">難しいのでチュートリアル（養成所）推奨</sapn>
+            コントローラー対応
+
+            <a href="https://kishunankoubai.github.io/Pentamond/" target="_blank">Play(PC向け)</a>
+        `,
+    },
+    {
         image: "image/tsd.png",
         title: "The Scattered Days!",
         year: "2026",
         creator: "いぽた",
         html: `
             <p>弾幕6作目</p>
-            <a href="https://ipotazero.github.io/The-Scattered-Days/" target="_blank">Play(スマホ/PC向け)</a>
+            <a href="https://ososikirackets.itch.io/the-scattered-days" target="_blank">Play(スマホ/PC向け)</a>
+        `,
+    },
+    {
+        image: "image/MekakureThumbnail.png",
+        title: "メカクレ",
+        year: "2026",
+        creator: "梅雨酒",
+        html: `
+            しずかに移動してゴールを目指そう！
+
+            シンプルな脱出アクションゲーム。
+            コントローラー対応
+            最初以外マウス操作不要
+
+            <a href="https://kishunankoubai.github.io/Mekakure/" target="_blank">Play(PC向け)</a>
+
         `,
     },
     {
