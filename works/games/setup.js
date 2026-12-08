@@ -77,7 +77,7 @@ const games = [
         creator: "いぽた、梅雨酒",
         html: `
             <p>弾幕4作目</p>
-            <a href="https://ipotazero.github.io/The-Noisy-Days/" target="_blank">Play(PC/スマホ向け)</a>
+            <a href="https://ososikirackets.itch.io/the-noisy-days" target="_blank">Play(PC/スマホ向け)</a>
         `,
     },
     {
@@ -190,7 +190,7 @@ const games = [
         html: `
             <p>
                 弾幕3作目、納得はいかなかった。
-                <a href="https://ipotazero.github.io/The-Twilight-Days/" target="_blank">Play(PC向け)</a>
+                <a href="https://ososikirackets.itch.io/the-twilight-days" target="_blank">Play(PC向け)</a>
             </p>
         `,
     },
@@ -238,7 +238,7 @@ const games = [
         html: `
             <p>
                 弾幕2作目。
-                <a href="https://ipotazero.github.io/The-Whimsical-Days/" target="_blank">Play(PC向け)</a>
+                <a href="https://ososikirackets.itch.io/the-whimsical-days" target="_blank">Play(PC向け)</a>
             </p>
         `,
     },
@@ -250,7 +250,7 @@ const games = [
         html: `
             <p>
                 弾幕1作目。
-                <a href="https://ipotazero.github.io/The-Delightful-Days/" target="_blank">Play(PC向け)</a>
+                <a href="https://ososikirackets.itch.io/the-delightful-days" target="_blank">Play(PC向け)</a>
             </p>
         `,
     },
